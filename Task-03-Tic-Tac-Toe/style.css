@@ -1,0 +1,155 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+
+    background:linear-gradient(135deg,#1d2671,#c33764);
+}
+
+/* Glass Card */
+
+.container{
+
+    background:rgba(255,255,255,.1);
+
+    backdrop-filter:blur(15px);
+
+    padding:40px;
+
+    border-radius:20px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.3);
+
+    text-align:center;
+
+    color:white;
+}
+
+h1{
+
+    margin-bottom:20px;
+}
+
+.status{
+
+    margin-bottom:25px;
+
+    font-size:20px;
+
+    font-weight:600;
+}
+
+/* Board */
+
+.board{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,100px);
+
+    gap:12px;
+
+    justify-content:center;
+
+    margin-bottom:30px;
+}
+
+.cell{
+
+    width:100px;
+
+    height:100px;
+
+    background:rgba(255,255,255,.15);
+
+    border-radius:15px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:42px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+.cell:hover{
+
+    background:rgba(255,255,255,.25);
+
+    transform:scale(1.05);
+}
+
+/* Winner */
+
+.winner{
+
+    background:#00c853 !important;
+
+    color:white;
+}
+
+/* Button */
+
+button{
+
+    padding:12px 30px;
+
+    border:none;
+
+    border-radius:30px;
+
+    background:#2196f3;
+
+    color:white;
+
+    font-size:16px;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+button:hover{
+
+    transform:translateY(-3px);
+
+    background:#1976d2;
+}
+
+/* Mobile */
+
+@media(max-width:500px){
+
+.board{
+
+grid-template-columns:repeat(3,80px);
+
+}
+
+.cell{
+
+width:80px;
+height:80px;
+font-size:34px;
+
+}
+
+}
